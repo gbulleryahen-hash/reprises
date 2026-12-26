@@ -1,6 +1,6 @@
 /* Éditeur de reprises de dressage — Copyright (C) 2026 gbulleryahen-hash — licence GNU GPL v3 ou ultérieure (voir LICENSE) */
 :root {
-  --css-v: "2026112202";   /* même numéro que dans index.html et app.js */
+  --css-v: "2026122601";   /* même numéro que dans index.html et app.js */
   --bg: #f6f3ee;
   --panel: #ffffff;
   --ink: #2b2420;
@@ -512,3 +512,7 @@ body.tool-move .shape:hover { opacity: .7; }
   .pv-box { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
   .pv-side { border-right: none; border-bottom: 1px solid var(--line, #e2ddd5); max-height: 45vh; }
 }
+
+/* Menus de la barre du haut : compacts, boutons sur une ligne */
+.topbar select#biblio, .topbar select#all-orient, header select#biblio, header select#all-orient { flex: 0 1 auto; width: 175px; min-width: 0; }
+.topbar button, header button { white-space: nowrap; }

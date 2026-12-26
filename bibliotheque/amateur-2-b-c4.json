@@ -1,0 +1,230 @@
+{
+  "version": 3,
+  "title": "Dressage Amateur 2 B (C4)",
+  "page": "paysage",
+  "split": 18,
+  "symScale": 1,
+  "cases": [
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "A\nX\n",
+      "textR": "Entrée au trot de travail.\nArrêt. Immobilité. Salut.\nRompre au trot de travail.",
+      "note": "La régularité du trot, la rectitude, l'attitude, la qualité de l'arrêt et des transitions. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 10, "y": 0}, {"x": 10, "y": 29}]},
+        {"t": "sym", "k": "halt", "g": "trot_trav", "x": 10, "y": 30, "a": 90},
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 10, "y": 31}, {"x": 10, "y": 60}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "C\nMXK\nKA",
+      "textR": "Piste à main droite.\nTrot moyen.\nTrot de travail",
+      "note": "La régularité, l'élasticité, l'équilibre, l'énergie et l'amplitude des foulées, l'attitude et les transitions. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 10, "y": 60}, {"x": 20, "y": 60}, {"x": 20, "y": 54}]},
+        {"t": "line", "g": "trot_moy", "m": "droit", "p": [{"x": 20, "y": 54}, {"x": 0, "y": 6}]},
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 0, "y": 6}, {"x": 0, "y": 0}, {"x": 10, "y": 0}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "A\nL\n\nMC",
+      "textR": "Doubler.\nCession à la jambe gauche.\nRejoindre la piste entre R et M.\nTrot de travail",
+      "note": "La régularité, l'élasticité, l'activité, le parallélisme au grand côté, l'attitude, le croisement des membres. — Coef. 2",
+      "shapes": [
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 10, "y": 0}, {"x": 10, "y": 18}]},
+        {"t": "line", "g": "trot_trav", "m": "cession", "p": [{"x": 10, "y": 18}, {"x": 20, "y": 48}]},
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 20, "y": 48}, {"x": 20, "y": 60}, {"x": 10, "y": 60}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "C\nCH",
+      "textR": "Sur un cercle de 20m, laisser filer les rênes pendant 15 à 20 mètres\nTrot de travail",
+      "note": "Le cheval doit étendre son encolure vers l'avant et vers le bas, sans perdre le contact, puis être remis en place. — Coef. 1",
+      "shapes": [
+        {"t": "circle", "g": "trot_trav", "m": "droit", "c": {"x": 10, "y": 50}, "r": 10, "a": {"x": 10, "y": 60}, "dir": 1},
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 10, "y": 60}, {"x": 0, "y": 60}, {"x": 0, "y": 54}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "HXF\nFA",
+      "textR": "Trot moyen.\nTrot de travail",
+      "note": "La régularité, l'élasticité, l'équilibre, l'énergie et l'amplitude des foulées, l'attitude et les transitions — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "trot_moy", "m": "droit", "p": [{"x": 0, "y": 54}, {"x": 20, "y": 6}]},
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 20, "y": 6}, {"x": 20, "y": 0}, {"x": 10, "y": 0}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "A\nL",
+      "textR": "Doubler\nCession à la jambe droite, rejoindre la piste entre S et H",
+      "note": "La régularité, l'élasticité, l'activité, le parallélisme au grand côté, l'attitude, le croisement des membres. — Coef. 2",
+      "shapes": [
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 10, "y": 0}, {"x": 10, "y": 18}]},
+        {"t": "line", "g": "trot_trav", "m": "cession", "p": [{"x": 10, "y": 18}, {"x": 0, "y": 48}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "HC\nC",
+      "textR": "Trot de travail\nSur un cercle de 20 mètres, laisser filer les rênes pendant 15 à 20 mètres",
+      "note": "Le cheval doit étendre son encolure vers l'avant et vers le bas, sans perdre le contact, puis être remis en place. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 0, "y": 48}, {"x": 0, "y": 60}, {"x": 10, "y": 60}]},
+        {"t": "circle", "g": "trot_trav", "m": "droit", "c": {"x": 10, "y": 50}, "r": 10, "a": {"x": 10, "y": 60}, "dir": -1}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "CMR\nRK",
+      "textR": "Pas moyen.\nPas allongé.",
+      "note": "La transition, le rythme du pas, l'activité, l'amplitude moyenne. Le rythme du pas, l'amplitude, l'attitude dépliée. — Coef. 2",
+      "shapes": [
+        {"t": "line", "g": "pas_moy", "m": "droit", "p": [{"x": 10, "y": 60}, {"x": 20, "y": 60}, {"x": 20, "y": 42}]},
+        {"t": "line", "g": "pas_all", "m": "droit", "p": [{"x": 20, "y": 42}, {"x": 0, "y": 6}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "KA",
+      "textR": "Pas moyen.",
+      "note": "La transition, le rythme du pas, l'activité, l'amplitude moyenne — Coef. 2",
+      "shapes": [
+        {"t": "line", "g": "pas_moy", "m": "droit", "p": [{"x": 0, "y": 6}, {"x": 0, "y": 0}, {"x": 10, "y": 0}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "A\nAFP",
+      "textR": "Départ au galop de travail à gauche.\nGalop de travail",
+      "note": "La précision et la fluidité, la qualité du galop, la rectitude. — Coef. 1",
+      "shapes": [
+        {"t": "sym", "k": "transition", "g": "galopG_trav", "x": 10, "y": 0, "a": 0},
+        {"t": "line", "g": "galopG_trav", "m": "droit", "p": [{"x": 10, "y": 0}, {"x": 20, "y": 0}, {"x": 20, "y": 18}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "PM",
+      "textR": "Galop moyen.",
+      "note": "La qualité du galop, l'amplitude, la rectitude, l'équilibre, la tendance montante. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "galopG_moy", "m": "droit", "p": [{"x": 20, "y": 18}, {"x": 20, "y": 54}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "MCH",
+      "textR": "Galop de travail.",
+      "note": "La franchise et la fluidité de la transition, la rectitude, l'équilibre. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "galopG_trav", "m": "droit", "p": [{"x": 20, "y": 54}, {"x": 20, "y": 60}, {"x": 0, "y": 60}, {"x": 0, "y": 54}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "HB\nPV\nVS",
+      "textR": "Changement de main au galop de travail.\n1/2 cercle au contre-galop.\nGalop de travail.",
+      "note": "La qualité du galop, l'activité, la rectitude, l'équilibre, l'attitude. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "galopG_trav", "m": "droit", "p": [{"x": 0, "y": 54}, {"x": 20, "y": 30}, {"x": 20, "y": 18}]},
+        {"t": "arc", "g": "galopG_trav", "m": "droit", "a": {"x": 20, "y": 18}, "b": {"x": 0, "y": 18}, "r": 10, "side": 1},
+        {"t": "line", "g": "galopG_trav", "m": "droit", "p": [{"x": 0, "y": 18}, {"x": 0, "y": 42}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "S\nSHC",
+      "textR": "Transition au trot de travail\nTrot de travail",
+      "note": "La franchise et la fluidité de la transition, la régularité du trot. — Coef. 1",
+      "shapes": [
+        {"t": "sym", "k": "transition", "g": "trot_trav", "x": 0, "y": 42, "a": 90},
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 0, "y": 42}, {"x": 0, "y": 60}, {"x": 10, "y": 60}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "C\nCMR",
+      "textR": "Départ au galop de travail à droite.\nGalop de travail",
+      "note": "La précision et la fluidité, la qualité du galop, la rectitude. — Coef. 1",
+      "shapes": [
+        {"t": "sym", "k": "transition", "g": "galopD_trav", "x": 10, "y": 60, "a": 0},
+        {"t": "line", "g": "galopD_trav", "m": "droit", "p": [{"x": 10, "y": 60}, {"x": 20, "y": 60}, {"x": 20, "y": 42}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "RF",
+      "textR": "Galop moyen.",
+      "note": "La qualité du galop, l'amplitude, la rectitude, l'équilibre, la tendance montante. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "galopD_moy", "m": "droit", "p": [{"x": 20, "y": 42}, {"x": 20, "y": 6}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "FAK",
+      "textR": "Galop de travail.",
+      "note": "La franchise et la fluidité de la transition, la rectitude, l'équilibre. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "galopD_trav", "m": "droit", "p": [{"x": 20, "y": 6}, {"x": 20, "y": 0}, {"x": 0, "y": 0}, {"x": 0, "y": 6}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "KB\nRS\nSV",
+      "textR": "Changement de main au galop de travail.\n1/2 cercle au contre galop.\nGalop de travail.",
+      "note": "La qualité du galop, l'activité, la rectitude, l'équilibre, l'attitude. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "galopD_trav", "m": "droit", "p": [{"x": 0, "y": 6}, {"x": 20, "y": 30}, {"x": 20, "y": 42}]},
+        {"t": "arc", "g": "galopD_trav", "m": "droit", "a": {"x": 20, "y": 42}, "b": {"x": 0, "y": 42}, "r": 10, "side": -1},
+        {"t": "line", "g": "galopD_trav", "m": "droit", "p": [{"x": 0, "y": 42}, {"x": 0, "y": 18}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "V\nVKA",
+      "textR": "Trot de travail.\nTrot de travail",
+      "note": "La franchise et la fluidité de la transition, la régularité du trot. — Coef. 1",
+      "shapes": [
+        {"t": "sym", "k": "transition", "g": "trot_trav", "x": 0, "y": 18, "a": 270},
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 0, "y": 18}, {"x": 0, "y": 0}, {"x": 10, "y": 0}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "A\nX\n",
+      "textR": "Doubler.\nArrêt. Immobilité. Salut.\nQuitter la piste au pas libre, les rênes longues.",
+      "note": "La régularité du trot, la rectitude, l'attitude, la qualité de l'arrêt et des transitions. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 10, "y": 0}, {"x": 10, "y": 29}]},
+        {"t": "sym", "k": "halt", "g": "trot_trav", "x": 10, "y": 30, "a": 90},
+        {"t": "line", "g": "pas_all", "m": "droit", "p": [{"x": 10, "y": 31}, {"x": 10, "y": 50}, {"x": 0, "y": 50}]}
+      ]
+    }
+  ]
+}

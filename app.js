@@ -16,7 +16,7 @@
 (() => {
   // Garde-fou de version : si le navigateur (ou GitHub Pages) a servi un ancien app.js ou style.css
   // avec la nouvelle page, index.html recharge app.js en contournant le cache, et la feuille de style ici.
-  const APP_V = '2026112202';
+  const APP_V = '2026122601';
   if (window.APP_V && window.APP_V !== APP_V) return;   // fichier périmé : on ne lance rien
   window.APP_LOADED = APP_V;
   (function checkCss() {
@@ -898,6 +898,21 @@
   if (!state.cases.length) state.cases.push(newCase());
   // Réglages de la barre d'outils : ils restent enclenchés (et sont mémorisés)
   const UI_KEY = 'reprises.outils';
+  // Reprises fournies avec le site : [groupe, [[fichier, titre], …]]
+  const BIBLIO = [
+    ['Amateur 2', [
+      ['amateur-2-grand-prix-c1.json', 'Amateur 2 Grand Prix (C1) / As Jeunes 2 Grand Prix'],
+      ['amateur-2-preliminaire-c2.json', 'Amateur 2 Préliminaire (C2) / As Jeunes 2 Préliminaire'],
+      ['amateur-2-a-c3.json', 'Amateur 2 A (C3)'],
+      ['amateur-2-b-c4.json', 'Amateur 2 B (C4)'],
+    ]],
+    ['Amateur 3', [
+      ['amateur-3-grand-prix-d1.json', 'Amateur 3 Grand Prix (D1)'],
+      ['amateur-3-preliminaire-d2.json', 'Amateur 3 Préliminaire (D2)'],
+      ['amateur-3-a-d3.json', 'Amateur 3 A (D3)'],
+      ['amateur-3-b-d4.json', 'Amateur 3 B (D4)'],
+    ]],
+  ];
   const LOOPS = [2, 3, 4, 5, 6];
   const ui = { tool: 'line', gait: 'trot_trav', move: 'droit', diam: 10, snap: true, loops: 3, serpW: 1, ccFlat: 4, ccN: 1 };
   try {
@@ -2401,6 +2416,28 @@
         history.clear(); redoStack.clear(); save(); renderAll();
       } catch (err) {
         alert('Impossible d’ouvrir ce fichier : ' + err.message);
+      }
+    };
+    // Reprises toutes prêtes (dossier bibliotheque/ du site)
+    $('#biblio').innerHTML = '<option value="">Reprises toutes prêtes…</option>' +
+      BIBLIO.map(([grp, items]) => `<optgroup label="${esc(grp)}">` +
+        items.map(([f, t]) => `<option value="${f}">${esc(t)}</option>`).join('') + '</optgroup>').join('');
+    $('#biblio').onchange = async e => {
+      const f = e.target.value;
+      e.target.value = '';
+      if (!f) return;
+      const busy = state.cases.some(c => c.shapes.length || c.textR || c.note);
+      if (busy && !confirm('La reprise en cours va être remplacée.\nPensez à l’enregistrer avant si vous voulez la garder.\n\nContinuer ?')) return;
+      try {
+        const res = await fetch(`bibliotheque/${f}?v=${APP_V}`);
+        if (!res.ok) throw new Error('fichier introuvable');
+        state = normalize(await res.json());
+        if (!state.cases.length) state.cases.push(newCase());
+        history.clear(); redoStack.clear(); save(); renderAll();
+        window.scrollTo(0, 0);
+      } catch (err) {
+        alert('Impossible d’ouvrir cette reprise : ' + err.message +
+          (location.protocol === 'file:' ? '\n(cette liste ne fonctionne que sur le site en ligne)' : ''));
       }
     };
     $('#title').oninput = e => { state.title = e.target.value; save(); };  // save() met aussi à jour la largeur

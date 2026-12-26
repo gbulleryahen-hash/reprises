@@ -1,0 +1,261 @@
+{
+  "version": 3,
+  "title": "Amateur 3 Préliminaire (D2)",
+  "page": "paysage",
+  "split": 18,
+  "symScale": 1,
+  "cases": [
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "A\nX\nXC\nC",
+      "textR": "Entrée au trot de travail.\nArrêt. Immobilité. Salut.\nRompre au trot de travail.\nPiste à main droite.",
+      "note": "La rectitude. L'immobilité et l'aplomb. La franchise du départ, l'attitude. La régularité du trot. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 10, "y": 0}, {"x": 10, "y": 29}]},
+        {"t": "sym", "k": "halt", "g": "trot_trav", "x": 10, "y": 30, "a": 90},
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 10, "y": 31}, {"x": 10, "y": 60}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "CMR\nRK\nKA",
+      "textR": "Trot de travail.\nChangement de main au trot moyen.\nTrot de travail.",
+      "note": "L'énergie et l'amplitude moyenne des foulées. Les transitions. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 10, "y": 60}, {"x": 20, "y": 60}, {"x": 20, "y": 42}]},
+        {"t": "line", "g": "trot_moy", "m": "droit", "p": [{"x": 20, "y": 42}, {"x": 0, "y": 6}]},
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 0, "y": 6}, {"x": 0, "y": 0}, {"x": 10, "y": 0}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "A\nL\nLX\nXM",
+      "textR": "Doubler.\nCercle à gauche de 10 m.\nTrot de travail.\nCession à la jambe gauche.",
+      "note": "La régularité du trot, le tracé. L'incurvation, l'attitude, l'activité. Le parallélisme au grand côté. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 10, "y": 0}, {"x": 10, "y": 18}]},
+        {"t": "circle", "g": "trot_trav", "m": "droit", "c": {"x": 5, "y": 18}, "r": 5, "a": {"x": 10, "y": 18}, "dir": 1},
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 10, "y": 18}, {"x": 10, "y": 30}]},
+        {"t": "line", "g": "trot_trav", "m": "cession", "p": [{"x": 10, "y": 30}, {"x": 20, "y": 54}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "MC\nCH",
+      "textR": "Trot de travail.\nPas moyen.",
+      "note": "Le maintien de l'activité, l'attitude. Franchise et fluidité de la transition. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 20, "y": 54}, {"x": 20, "y": 60}, {"x": 10, "y": 60}]},
+        {"t": "sym", "k": "transition", "g": "pas_moy", "x": 10, "y": 60, "a": 180},
+        {"t": "line", "g": "pas_moy", "m": "droit", "p": [{"x": 10, "y": 60}, {"x": 0, "y": 60}, {"x": 0, "y": 54}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "HSP\nPF",
+      "textR": "Changement de main au pas allongé.\nPas moyen.",
+      "note": "Le rythme du pas, l'attitude dépliée. L'amplitude, les changements d'attitude. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "pas_all", "m": "droit", "p": [{"x": 0, "y": 54}, {"x": 0, "y": 42}, {"x": 20, "y": 18}]},
+        {"t": "sym", "k": "transition", "g": "pas_moy", "x": 20, "y": 18, "a": 270},
+        {"t": "line", "g": "pas_moy", "m": "droit", "p": [{"x": 20, "y": 18}, {"x": 20, "y": 6}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "F\nFA\nA",
+      "textR": "Départ au trot de travail.\nTrot de travail.\nDoubler.",
+      "note": "La franchise du départ. La régularité du trot, le tracé. — Coef. 1",
+      "shapes": [
+        {"t": "sym", "k": "transition", "g": "trot_trav", "x": 20, "y": 6, "a": 270},
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 20, "y": 6}, {"x": 20, "y": 0}, {"x": 10, "y": 0}, {"x": 10, "y": 18}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "L\nLX",
+      "textR": "Cercle à droite de 10 m.\nTrot de travail.",
+      "note": "L'incurvation, l'attitude, l'activité. La régularité du trot, le tracé. — Coef. 1",
+      "shapes": [
+        {"t": "circle", "g": "trot_trav", "m": "droit", "c": {"x": 15, "y": 18}, "r": 5, "a": {"x": 10, "y": 18}, "dir": -1},
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 10, "y": 18}, {"x": 10, "y": 30}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "XH\nHC",
+      "textR": "Cession à la jambe droite.\nTrot de travail.",
+      "note": "Le parallélisme au grand côté. Le maintien de l'activité, l'attitude. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "trot_trav", "m": "cession", "p": [{"x": 10, "y": 30}, {"x": 0, "y": 54}]},
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 0, "y": 54}, {"x": 0, "y": 60}, {"x": 10, "y": 60}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "C\nCMR",
+      "textR": "Départ au galop de travail à droite.\nGalop de travail.",
+      "note": "Correction et franchise du départ. La correction et la rectitude du galop. — Coef. 1",
+      "shapes": [
+        {"t": "sym", "k": "transition", "g": "galopD_trav", "x": 10, "y": 60, "a": 0},
+        {"t": "line", "g": "galopD_trav", "m": "droit", "p": [{"x": 10, "y": 60}, {"x": 20, "y": 60}, {"x": 20, "y": 42}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "RP\nPV",
+      "textR": "Galop de travail (galoper droit).\nDoubler.",
+      "note": "Le maintien de l'activité, l'attitude. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "galopD_trav", "m": "droit", "p": [{"x": 20, "y": 42}, {"x": 20, "y": 18}, {"x": 10, "y": 18}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "vers L\nLVE\nE",
+      "textR": "Transition au pas moyen.\nPas moyen.\nPiste à main droite.",
+      "note": "Franchise et fluidité de la transition. Le rythme du pas. Le maintien de l'activité, l'attitude. — Coef. 1",
+      "shapes": [
+        {"t": "sym", "k": "transition", "g": "pas_moy", "x": 10, "y": 18, "a": 180},
+        {"t": "line", "g": "pas_moy", "m": "droit", "p": [{"x": 10, "y": 18}, {"x": 0, "y": 18}, {"x": 0, "y": 30}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "E\nV",
+      "textR": "1/2 cercle hanches en dedans de 5 m.\nRejoindre la piste en marchant droit.",
+      "note": "L'incurvation, la correction du croisement. La rectitude sur l'oblique. — Coef. 1",
+      "shapes": [
+        {"t": "arc", "g": "pas_moy", "m": "hdedans", "a": {"x": 0, "y": 30}, "b": {"x": 5, "y": 25}, "r": 2.5, "side": 1},
+        {"t": "line", "g": "pas_moy", "m": "droit", "p": [{"x": 5, "y": 25}, {"x": 0, "y": 18}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "Entre V et K\nKA",
+      "textR": "Départ au galop de travail à gauche.\nGalop de travail.",
+      "note": "La franchise du départ. La correction et la rectitude du galop. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "pas_moy", "m": "droit", "p": [{"x": 0, "y": 18}, {"x": 0, "y": 12}]},
+        {"t": "sym", "k": "transition", "g": "galopG_trav", "x": 0, "y": 12, "a": 270},
+        {"t": "line", "g": "galopG_trav", "m": "droit", "p": [{"x": 0, "y": 12}, {"x": 0, "y": 6}, {"x": 0, "y": 0}, {"x": 10, "y": 0}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "AC",
+      "textR": "Serpentine de 3 boucles passant par E sur le pied gauche.",
+      "note": "La correction et la rectitude du galop. L'aisance du contre galop, l'attitude. — Coef. 1",
+      "shapes": [
+        {"t": "arc", "g": "galopG_trav", "m": "droit", "a": {"x": 10, "y": 0}, "b": {"x": 10, "y": 20}, "r": 10, "side": 1},
+        {"t": "arc", "g": "galopG_trav", "m": "droit", "a": {"x": 10, "y": 20}, "b": {"x": 10, "y": 40}, "r": 10, "side": -1},
+        {"t": "arc", "g": "galopG_trav", "m": "droit", "a": {"x": 10, "y": 40}, "b": {"x": 10, "y": 60}, "r": 10, "side": 1}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "CHS\nSV\nVP",
+      "textR": "Galop de travail.\nGalop de travail (galoper droit).\nDoubler.",
+      "note": "La correction et la rectitude du galop. Le maintien de l'activité, l'attitude. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "galopG_trav", "m": "droit", "p": [{"x": 10, "y": 60}, {"x": 0, "y": 60}, {"x": 0, "y": 42}, {"x": 0, "y": 18}, {"x": 10, "y": 18}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "vers L\nLPB\nB",
+      "textR": "Transition au pas moyen.\nPas moyen.\nPiste à main gauche.",
+      "note": "Franchise et fluidité de la transition. Le rythme du pas. Le maintien de l'activité, l'attitude. — Coef. 1",
+      "shapes": [
+        {"t": "sym", "k": "transition", "g": "pas_moy", "x": 10, "y": 18, "a": 0},
+        {"t": "line", "g": "pas_moy", "m": "droit", "p": [{"x": 10, "y": 18}, {"x": 20, "y": 18}, {"x": 20, "y": 30}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "B\nP",
+      "textR": "1/2 cercle hanches en dedans de 5 m.\nRejoindre la piste en marchant droit.",
+      "note": "L'incurvation, la correction du croisement. La rectitude sur l'oblique. — Coef. 1",
+      "shapes": [
+        {"t": "arc", "g": "pas_moy", "m": "hdedans", "a": {"x": 20, "y": 30}, "b": {"x": 15, "y": 25}, "r": 2.5, "side": -1},
+        {"t": "line", "g": "pas_moy", "m": "droit", "p": [{"x": 15, "y": 25}, {"x": 20, "y": 18}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "Entre P et F\nFAK",
+      "textR": "Départ au galop de travail à droite.\nGalop de travail.",
+      "note": "La franchise du départ. La correction et la rectitude du galop. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "pas_moy", "m": "droit", "p": [{"x": 20, "y": 18}, {"x": 20, "y": 12}]},
+        {"t": "sym", "k": "transition", "g": "galopD_trav", "x": 20, "y": 12, "a": 270},
+        {"t": "line", "g": "galopD_trav", "m": "droit", "p": [{"x": 20, "y": 12}, {"x": 20, "y": 6}, {"x": 20, "y": 0}, {"x": 10, "y": 0}, {"x": 0, "y": 0}, {"x": 0, "y": 6}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "KS\nS",
+      "textR": "Progressivement galop moyen.\nGalop de travail.",
+      "note": "La correction et la rectitude du galop. Les foulées plus amples, l'attitude. Les transitions. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "galopD_moy", "m": "droit", "p": [{"x": 0, "y": 6}, {"x": 0, "y": 42}]},
+        {"t": "sym", "k": "transition", "g": "galopD_trav", "x": 0, "y": 42, "a": 90}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "Entre S et H\n\nRB",
+      "textR": "1/2 cercle de 20 m, vers la ligne du milieu avancer les mains vers la bouche du cheval et rompre le contact 2 à 3 foulées.\nRejoindre la piste entre M et R.\nGalop de travail.",
+      "note": "Le maintien de l'activité et de l'attitude. Les rênes clairement détendues 2 à 3 foulées, l'équilibre. La correction et la rectitude du galop. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "galopD_trav", "m": "droit", "p": [{"x": 0, "y": 42}, {"x": 0, "y": 48}]},
+        {"t": "arc", "g": "galopD_trav", "m": "droit", "a": {"x": 0, "y": 48}, "b": {"x": 20, "y": 48}, "r": 10, "side": 1},
+        {"t": "line", "g": "galopD_trav", "m": "droit", "p": [{"x": 20, "y": 48}, {"x": 20, "y": 42}, {"x": 20, "y": 30}]}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "B\nP\nPL",
+      "textR": "Trot de travail.\nDemi cercle de 10 m.\nTrot de travail.",
+      "note": "Franchise et fluidité de la transition. La régularité du trot, le tracé, l'incurvation. — Coef. 1",
+      "shapes": [
+        {"t": "sym", "k": "transition", "g": "trot_trav", "x": 20, "y": 30, "a": 270},
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 20, "y": 30}, {"x": 20, "y": 18}]},
+        {"t": "arc", "g": "trot_trav", "m": "droit", "a": {"x": 20, "y": 18}, "b": {"x": 10, "y": 18}, "r": 5, "side": 1}
+      ]
+    },
+    {
+      "size": 60,
+      "orient": "v2",
+      "textL": "LI\nI\n",
+      "textR": "Trot de travail.\nArrêt, immobilité, Salut.\nQuitter la piste au pas libre, les rênes longues.",
+      "note": "Netteté et fluidité de la transition. La correction de l'arrêt et l'immobilité. — Coef. 1",
+      "shapes": [
+        {"t": "line", "g": "trot_trav", "m": "droit", "p": [{"x": 10, "y": 18}, {"x": 10, "y": 41}]},
+        {"t": "sym", "k": "halt", "g": "trot_trav", "x": 10, "y": 42, "a": 90},
+        {"t": "line", "g": "pas_all", "m": "droit", "p": [{"x": 10, "y": 43}, {"x": 10, "y": 54}, {"x": 0, "y": 54}]}
+      ]
+    }
+  ]
+}
