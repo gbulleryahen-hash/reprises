@@ -16,7 +16,7 @@
 (() => {
   // Garde-fou de version : si le navigateur (ou GitHub Pages) a servi un ancien app.js ou style.css
   // avec la nouvelle page, index.html recharge app.js en contournant le cache, et la feuille de style ici.
-  const APP_V = '2026122601';
+  const APP_V = '2026122602';
   if (window.APP_V && window.APP_V !== APP_V) return;   // fichier périmé : on ne lance rien
   window.APP_LOADED = APP_V;
   (function checkCss() {
@@ -900,6 +900,12 @@
   const UI_KEY = 'reprises.outils';
   // Reprises fournies avec le site : [groupe, [[fichier, titre], …]]
   const BIBLIO = [
+    ['Amateur 1', [
+      ['amateur-1-grand-prix-b1.json', 'Amateur 1 Grand Prix (B1)'],
+      ['amateur-1-preliminaire-b2.json', 'Amateur 1 Préliminaire (B2)'],
+      ['amateur-1-a-b3.json', 'Amateur 1 A (B3)'],
+      ['amateur-1-b-b4.json', 'Amateur 1 B (B4)'],
+    ]],
     ['Amateur 2', [
       ['amateur-2-grand-prix-c1.json', 'Amateur 2 Grand Prix (C1) / As Jeunes 2 Grand Prix'],
       ['amateur-2-preliminaire-c2.json', 'Amateur 2 Préliminaire (C2) / As Jeunes 2 Préliminaire'],

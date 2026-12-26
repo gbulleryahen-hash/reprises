@@ -1,0 +1,1132 @@
+{
+ "version": 3,
+ "scaleV": 2,
+ "title": "Amateur 1 Préliminaire (B2)",
+ "page": "paysage",
+ "split": 18,
+ "symScale": 1,
+ "lineW": 1,
+ "cases": [
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "A\nX\n\nXC",
+   "textR": "Entrée au galop rassemblé.\nArrêt. Immobilité. Salut.\nRompre au trot rassemblé.\nTrot rassemblé.",
+   "note": "La qualité des allures, de l'arrêt et des transitions. La rectitude. Le contact et la nuque. — Coef. 1",
+   "shapes": [
+    {
+     "t": "line",
+     "g": "galopD_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 10,
+       "y": 0
+      },
+      {
+       "x": 10,
+       "y": 29
+      }
+     ]
+    },
+    {
+     "t": "sym",
+     "k": "halt",
+     "g": "trot_ras",
+     "x": 10,
+     "y": 30,
+     "a": 90
+    },
+    {
+     "t": "line",
+     "g": "trot_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 10,
+       "y": 31
+      },
+      {
+       "x": 10,
+       "y": 60
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "C\nR",
+   "textR": "Piste à main droite.\nCercle à droite de 10 mètres de diamètre.",
+   "note": "La régularité et la qualité du trot, le rassembler et l'équilibre. L'incurvation, la taille et le dessin du cercle. — Coef. 1",
+   "shapes": [
+    {
+     "t": "line",
+     "g": "trot_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 10,
+       "y": 60
+      },
+      {
+       "x": 20,
+       "y": 60
+      },
+      {
+       "x": 20,
+       "y": 42
+      }
+     ]
+    },
+    {
+     "t": "circle",
+     "g": "trot_ras",
+     "m": "droit",
+     "c": {
+      "x": 15,
+      "y": 42
+     },
+     "r": 5,
+     "a": {
+      "x": 20,
+      "y": 42
+     },
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "RP",
+   "textR": "Épaule en dedans à droite.",
+   "note": "La régularité et la qualité du trot, l'incurvation et la stabilité de l'angle. Le rassembler, l'équilibre et la fluidité. — Coef. 1",
+   "shapes": [
+    {
+     "t": "line",
+     "g": "trot_ras",
+     "m": "shoulder",
+     "p": [
+      {
+       "x": 20,
+       "y": 42
+      },
+      {
+       "x": 20,
+       "y": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "PL\nLR",
+   "textR": "Demi-cercle à droite de 10 mètres de diamètre.\nAppuyer à droite.",
+   "note": "La régularité et la qualité du trot, l'incurvation régulière, le rassembler, l'équilibre, la fluidité et le croisement des membres. — Coef. 2",
+   "shapes": [
+    {
+     "t": "arc",
+     "g": "trot_ras",
+     "m": "droit",
+     "a": {
+      "x": 20,
+      "y": 18
+     },
+     "b": {
+      "x": 10,
+      "y": 18
+     },
+     "r": 5,
+     "side": 1
+    },
+    {
+     "t": "line",
+     "g": "trot_ras",
+     "m": "appuyer",
+     "p": [
+      {
+       "x": 10,
+       "y": 18
+      },
+      {
+       "x": 20,
+       "y": 42
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "M\nG\n\nH",
+   "textR": "Doubler.\nArrêt. Immobilité.\nReculer de 4 pas et départ immédiat au trot rassemblé.\nPiste à main gauche.",
+   "note": "La qualité de l'arrêt et des transitions. Perméabilité et fluidité, la rectitude. Correction du nombre de pas diagonaux. — Coef. 1",
+   "shapes": [
+    {
+     "t": "line",
+     "g": "trot_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 20,
+       "y": 42
+      },
+      {
+       "x": 20,
+       "y": 54
+      },
+      {
+       "x": 11,
+       "y": 54
+      }
+     ]
+    },
+    {
+     "t": "sym",
+     "k": "halt",
+     "g": "trot_ras",
+     "x": 10,
+     "y": 54,
+     "a": 180
+    },
+    {
+     "t": "line",
+     "g": "reculer",
+     "m": "droit",
+     "p": [
+      {
+       "x": 10,
+       "y": 54
+      },
+      {
+       "x": 13,
+       "y": 54
+      }
+     ]
+    },
+    {
+     "t": "line",
+     "g": "trot_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 13,
+       "y": 54
+      },
+      {
+       "x": 0,
+       "y": 54
+      },
+      {
+       "x": 0,
+       "y": 42
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "SF\nFA",
+   "textR": "Trot moyen.\nTrot rassemblé.",
+   "note": "La régularité, l'élasticité, l'équilibre et l'engagement des postérieurs. L'amplitude des foulées et l'adaptation de l'attitude. Les deux transitions. — Coef. 1",
+   "shapes": [
+    {
+     "t": "line",
+     "g": "trot_moy",
+     "m": "droit",
+     "p": [
+      {
+       "x": 0,
+       "y": 42
+      },
+      {
+       "x": 20,
+       "y": 6
+      }
+     ]
+    },
+    {
+     "t": "sym",
+     "k": "transition",
+     "g": "trot_ras",
+     "x": 20,
+     "y": 6,
+     "a": 270
+    },
+    {
+     "t": "line",
+     "g": "trot_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 20,
+       "y": 6
+      },
+      {
+       "x": 20,
+       "y": 0
+      },
+      {
+       "x": 10,
+       "y": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "A\nAKV",
+   "textR": "Transition au pas moyen.\nPas moyen.",
+   "note": "La régularité et la souplesse du dos, l'activité, l'amplitude modérée des foulées et l'adaptation de l'attitude, la liberté des épaules. La transition au pas. — Coef. 1",
+   "shapes": [
+    {
+     "t": "sym",
+     "k": "transition",
+     "g": "pas_moy",
+     "x": 10,
+     "y": 0,
+     "a": 180
+    },
+    {
+     "t": "line",
+     "g": "pas_moy",
+     "m": "droit",
+     "p": [
+      {
+       "x": 10,
+       "y": 0
+      },
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 0,
+       "y": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "VR",
+   "textR": "Pas allongé.",
+   "note": "La régularité et la souplesse du dos, l'activité et l'amplitude. La liberté des épaules. Se déplie « vers le contact ». — Coef. 2",
+   "shapes": [
+    {
+     "t": "line",
+     "g": "pas_all",
+     "m": "droit",
+     "p": [
+      {
+       "x": 0,
+       "y": 18
+      },
+      {
+       "x": 20,
+       "y": 42
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "RMG\nentre G et H",
+   "textR": "Pas rassemblé.\nDemi-pirouette à gauche.",
+   "note": "La régularité, l'activité, le rassembler, la taille, le pli et l'incurvation de la demi-pirouette. La tendance au mouvement en avant. Le maintien des 4 temps égaux. — Coef. 1",
+   "shapes": [
+    {
+     "t": "sym",
+     "k": "transition",
+     "g": "pas_ras",
+     "x": 20,
+     "y": 42,
+     "a": 90
+    },
+    {
+     "t": "line",
+     "g": "pas_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 20,
+       "y": 42
+      },
+      {
+       "x": 20,
+       "y": 54
+      },
+      {
+       "x": 5,
+       "y": 54
+      }
+     ]
+    },
+    {
+     "t": "sym",
+     "k": "dt_hanches_g",
+     "g": "pas_ras",
+     "x": 5,
+     "y": 54,
+     "a": 180
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "entre G et M",
+   "textR": "Demi-pirouette à droite.",
+   "note": "La régularité, l'activité, le rassembler, la taille, le pli et l'incurvation de la demi-pirouette. La tendance au mouvement en avant. Le maintien des 4 temps égaux. — Coef. 1",
+   "shapes": [
+    {
+     "t": "line",
+     "g": "pas_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 5,
+       "y": 53.2
+      },
+      {
+       "x": 15,
+       "y": 53.2
+      }
+     ]
+    },
+    {
+     "t": "sym",
+     "k": "dt_hanches",
+     "g": "pas_ras",
+     "x": 15,
+     "y": 53.2,
+     "a": 0
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "",
+   "textR": "Le pas rassemblé R-M-G-(H)-G-(M)-G.",
+   "note": "La régularité, la souplesse du dos, le raccourcissement et l'élévation des pas, l'activité, se porte de lui-même. — Coef. 1",
+   "shapes": [
+    {
+     "t": "line",
+     "g": "pas_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 15,
+       "y": 52.4
+      },
+      {
+       "x": 10,
+       "y": 52.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "G\nH\nS",
+   "textR": "Départ au trot rassemblé.\nPiste à main gauche.\nCercle à gauche de 10 mètres de diamètre.",
+   "note": "La régularité et la qualité du trot. Le rassembler et l'équilibre. L'incurvation, la taille et le dessin du cercle. — Coef. 1",
+   "shapes": [
+    {
+     "t": "sym",
+     "k": "transition",
+     "g": "trot_ras",
+     "x": 10,
+     "y": 52.4,
+     "a": 180
+    },
+    {
+     "t": "line",
+     "g": "trot_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 10,
+       "y": 52.4
+      },
+      {
+       "x": 0,
+       "y": 52.4
+      },
+      {
+       "x": 0,
+       "y": 42
+      }
+     ]
+    },
+    {
+     "t": "circle",
+     "g": "trot_ras",
+     "m": "droit",
+     "c": {
+      "x": 5,
+      "y": 42
+     },
+     "r": 5,
+     "a": {
+      "x": 0,
+      "y": 42
+     },
+     "dir": 1
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "SV",
+   "textR": "Épaule en dedans à gauche.",
+   "note": "La régularité et la qualité du trot, l'incurvation et la stabilité de l'angle. Le rassembler, l'équilibre et la fluidité. — Coef. 1",
+   "shapes": [
+    {
+     "t": "line",
+     "g": "trot_ras",
+     "m": "shoulder",
+     "p": [
+      {
+       "x": 0,
+       "y": 42
+      },
+      {
+       "x": 0,
+       "y": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "VL\nLS\nSHCM",
+   "textR": "Demi-cercle à gauche de 10 mètres de diamètre.\nAppuyer à gauche.\nTrot rassemblé.",
+   "note": "La régularité et la qualité du trot, l'incurvation régulière, le rassembler, l'équilibre, la fluidité et le croisement des membres. — Coef. 2",
+   "shapes": [
+    {
+     "t": "arc",
+     "g": "trot_ras",
+     "m": "droit",
+     "a": {
+      "x": 0,
+      "y": 18
+     },
+     "b": {
+      "x": 10,
+      "y": 18
+     },
+     "r": 5,
+     "side": -1
+    },
+    {
+     "t": "line",
+     "g": "trot_ras",
+     "m": "appuyer",
+     "p": [
+      {
+       "x": 10,
+       "y": 18
+      },
+      {
+       "x": 0,
+       "y": 42
+      }
+     ]
+    },
+    {
+     "t": "line",
+     "g": "trot_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 0,
+       "y": 42
+      },
+      {
+       "x": 0,
+       "y": 60
+      },
+      {
+       "x": 20,
+       "y": 60
+      },
+      {
+       "x": 20,
+       "y": 54
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "MXK\nKA",
+   "textR": "Trot allongé.\nTrot rassemblé.",
+   "note": "La régularité, l'élasticité, l'équilibre et l'énergie des postérieurs, l'amplitude. L'adaptation de l'attitude. Différence avec le trot moyen. — Coef. 1",
+   "shapes": [
+    {
+     "t": "line",
+     "g": "trot_all",
+     "m": "droit",
+     "p": [
+      {
+       "x": 20,
+       "y": 54
+      },
+      {
+       "x": 0,
+       "y": 6
+      }
+     ]
+    },
+    {
+     "t": "sym",
+     "k": "transition",
+     "g": "trot_ras",
+     "x": 0,
+     "y": 6,
+     "a": 270
+    },
+    {
+     "t": "line",
+     "g": "trot_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 0,
+       "y": 6
+      },
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 10,
+       "y": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "M et K",
+   "textR": "Les transitions.",
+   "note": "Le maintien du rythme, la fluidité, la précision et le moelleux des transitions. L'adaptation de l'attitude. — Coef. 1",
+   "shapes": [
+    {
+     "t": "sym",
+     "k": "transition",
+     "g": "trot_all",
+     "x": 20,
+     "y": 54,
+     "a": 247
+    },
+    {
+     "t": "sym",
+     "k": "transition",
+     "g": "trot_ras",
+     "x": 0,
+     "y": 6,
+     "a": 270
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "A",
+   "textR": "Départ au galop rassemblé à gauche.",
+   "note": "La précision et la fluidité de la transition. La qualité du galop. — Coef. 1",
+   "shapes": [
+    {
+     "t": "sym",
+     "k": "transition",
+     "g": "galopG_ras",
+     "x": 10,
+     "y": 0,
+     "a": 0
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "AFP\nP\nL\nV",
+   "textR": "Galop rassemblé.\nDoubler.\nChangement de pied.\nPiste à main droite.",
+   "note": "La correction, l'équilibre, la fluidité, la tendance montante, la rectitude du changement. — Coef. 1",
+   "shapes": [
+    {
+     "t": "line",
+     "g": "galopG_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 10,
+       "y": 0
+      },
+      {
+       "x": 20,
+       "y": 0
+      },
+      {
+       "x": 20,
+       "y": 18
+      },
+      {
+       "x": 10,
+       "y": 18
+      }
+     ]
+    },
+    {
+     "t": "sym",
+     "k": "transition",
+     "g": "galopD_ras",
+     "x": 10,
+     "y": 18,
+     "a": 180
+    },
+    {
+     "t": "line",
+     "g": "galopD_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 10,
+       "y": 18
+      },
+      {
+       "x": 0,
+       "y": 18
+      },
+      {
+       "x": 0,
+       "y": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "",
+   "textR": "Le galop rassemblé A-F-P, V-E.",
+   "note": "La qualité du galop, le rassembler, la rectitude. — Coef. 1",
+   "shapes": []
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "EG\nC",
+   "textR": "Appuyer à droite.\nPiste à main droite.",
+   "note": "La qualité du galop. Le rassembler et l'équilibre, l'incurvation régulière, la fluidité. — Coef. 1",
+   "shapes": [
+    {
+     "t": "line",
+     "g": "galopD_ras",
+     "m": "appuyer",
+     "p": [
+      {
+       "x": 0,
+       "y": 30
+      },
+      {
+       "x": 10,
+       "y": 54
+      }
+     ]
+    },
+    {
+     "t": "line",
+     "g": "galopD_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 10,
+       "y": 54
+      },
+      {
+       "x": 10,
+       "y": 60
+      },
+      {
+       "x": 20,
+       "y": 60
+      },
+      {
+       "x": 20,
+       "y": 54
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "ME\nI",
+   "textR": "Galop rassemblé.\nChangement de pied.",
+   "note": "La correction, l'équilibre, la fluidité, la tendance montante, la rectitude. La qualité du galop avant et après. — Coef. 1",
+   "shapes": [
+    {
+     "t": "line",
+     "g": "galopD_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 20,
+       "y": 54
+      },
+      {
+       "x": 10,
+       "y": 42
+      }
+     ]
+    },
+    {
+     "t": "sym",
+     "k": "transition",
+     "g": "galopG_ras",
+     "x": 10,
+     "y": 42,
+     "a": 230
+    },
+    {
+     "t": "line",
+     "g": "galopG_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 10,
+       "y": 42
+      },
+      {
+       "x": 0,
+       "y": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "EF\nL",
+   "textR": "Galop rassemblé.\nChangement de pied.",
+   "note": "La correction, l'équilibre, la fluidité, la tendance montante, la rectitude. La qualité du galop avant et après. — Coef. 1",
+   "shapes": [
+    {
+     "t": "line",
+     "g": "galopG_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 0,
+       "y": 30
+      },
+      {
+       "x": 10,
+       "y": 18
+      }
+     ]
+    },
+    {
+     "t": "sym",
+     "k": "transition",
+     "g": "galopD_ras",
+     "x": 10,
+     "y": 18,
+     "a": 310
+    },
+    {
+     "t": "line",
+     "g": "galopD_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 10,
+       "y": 18
+      },
+      {
+       "x": 20,
+       "y": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "AKV\nV\nL\nP",
+   "textR": "Galop rassemblé.\nDoubler.\nChangement de pied.\nPiste à main gauche.",
+   "note": "La correction, l'équilibre, la fluidité, la tendance montante, la rectitude du changement. — Coef. 1",
+   "shapes": [
+    {
+     "t": "line",
+     "g": "galopD_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 20,
+       "y": 6
+      },
+      {
+       "x": 20,
+       "y": 0
+      },
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 0,
+       "y": 18
+      },
+      {
+       "x": 10,
+       "y": 18
+      }
+     ]
+    },
+    {
+     "t": "sym",
+     "k": "transition",
+     "g": "galopG_ras",
+     "x": 10,
+     "y": 18,
+     "a": 0
+    },
+    {
+     "t": "line",
+     "g": "galopG_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 10,
+       "y": 18
+      },
+      {
+       "x": 20,
+       "y": 18
+      },
+      {
+       "x": 20,
+       "y": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "",
+   "textR": "Le galop rassemblé A-K-V, P-B.",
+   "note": "La qualité du galop, le rassembler, la rectitude. — Coef. 1",
+   "shapes": []
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "BG\nC",
+   "textR": "Appuyer à gauche.\nPiste à main gauche.",
+   "note": "La qualité du galop. Le rassembler et l'équilibre, l'incurvation régulière, la fluidité. — Coef. 1",
+   "shapes": [
+    {
+     "t": "line",
+     "g": "galopG_ras",
+     "m": "appuyer",
+     "p": [
+      {
+       "x": 20,
+       "y": 30
+      },
+      {
+       "x": 10,
+       "y": 54
+      }
+     ]
+    },
+    {
+     "t": "line",
+     "g": "galopG_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 10,
+       "y": 54
+      },
+      {
+       "x": 10,
+       "y": 60
+      },
+      {
+       "x": 0,
+       "y": 60
+      },
+      {
+       "x": 0,
+       "y": 54
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "HK\nKA",
+   "textR": "Galop allongé.\nGalop rassemblé.",
+   "note": "La qualité du galop, la projection et l'allongement des foulées. La tendance montante. L'adaptation de l'attitude. La rectitude. — Coef. 1",
+   "shapes": [
+    {
+     "t": "line",
+     "g": "galopG_all",
+     "m": "droit",
+     "p": [
+      {
+       "x": 0,
+       "y": 54
+      },
+      {
+       "x": 0,
+       "y": 6
+      }
+     ]
+    },
+    {
+     "t": "sym",
+     "k": "transition",
+     "g": "galopG_ras",
+     "x": 0,
+     "y": 6,
+     "a": 270
+    },
+    {
+     "t": "line",
+     "g": "galopG_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 0,
+       "y": 6
+      },
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 10,
+       "y": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "H et K",
+   "textR": "Les transitions.",
+   "note": "La précision et le moelleux des deux transitions. L'équilibre et la rectitude. — Coef. 1",
+   "shapes": [
+    {
+     "t": "sym",
+     "k": "transition",
+     "g": "galopG_all",
+     "x": 0,
+     "y": 54,
+     "a": 270
+    },
+    {
+     "t": "sym",
+     "k": "transition",
+     "g": "galopG_ras",
+     "x": 0,
+     "y": 6,
+     "a": 270
+    }
+   ]
+  },
+  {
+   "size": 60,
+   "orient": "v2",
+   "textL": "A\nX\n",
+   "textR": "Doubler dans la longueur.\nArrêt. Immobilité. Salut.\nQuitter la piste au pas libre, les rênes longues.",
+   "note": "La qualité du galop, de l'arrêt et de la transition. La rectitude. Le contact et la nuque. — Coef. 1",
+   "shapes": [
+    {
+     "t": "line",
+     "g": "galopG_ras",
+     "m": "droit",
+     "p": [
+      {
+       "x": 10,
+       "y": 0
+      },
+      {
+       "x": 10,
+       "y": 29
+      }
+     ]
+    },
+    {
+     "t": "sym",
+     "k": "halt",
+     "g": "galopG_ras",
+     "x": 10,
+     "y": 30,
+     "a": 90
+    },
+    {
+     "t": "line",
+     "g": "paslibre",
+     "m": "droit",
+     "p": [
+      {
+       "x": 10,
+       "y": 31
+      },
+      {
+       "x": 10,
+       "y": 60
+      },
+      {
+       "x": 0,
+       "y": 60
+      },
+      {
+       "x": 0,
+       "y": 54
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
